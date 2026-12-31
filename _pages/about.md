@@ -147,7 +147,7 @@ We analyze how random data affect sensing in clutter and design pilots that maxi
 </details>
 
 
-# 👥 Research Group
+# 👥 Group
 {: id="-research-group" style="scroll-margin-top: 1.5rem;"}
 
 Our research group at Southeast University focuses on two main areas.
@@ -189,7 +189,7 @@ Students are grouped by year of entry and listed alphabetically by family name.
 
 
 
-# 🎖 Honors and Awards
+# 🎖 Awards
 {: id="-honors-and-awards"}
 
 - *2026* &nbsp; Youth Science and Technology Award, Jiangsu Cyberspace Security Society (江苏省网络空间安全学会青年科技奖).
@@ -200,7 +200,7 @@ Students are grouped by year of entry and listed alphabetically by family name.
 - *2024* &nbsp; Zijin Young Scholar, Southeast University and Huawei (东南大学–华为“紫金青年学者”).
 
 
-# 📖 Education and Experience
+# 📖 Experience
 {: id="-educations"}
 
 - *Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
@@ -212,15 +212,15 @@ Students are grouped by year of entry and listed alphabetically by family name.
 - *2012–2016* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
 
 
-# 🔬 Research Grants
+# 🔬 Funding
 {: id="-research-grants"}
 
-- **Principal Investigator**, Young Scientists Fund, National Natural Science Foundation of China (国家自然科学基金青年项目).
+- **Principal Investigator**, Young Scientists Fund, National Natural Science Foundation of China (国家自然科学基金青年项目), 2026.1 - 2028.12.
 
-- **Principal Investigator**, Young Scientists Fund, Basic Research Program of Jiangsu Province (江苏省自然科学基金青年项目).
+- **Principal Investigator**, Young Scientists Fund, Basic Research Program of Jiangsu Province (江苏省自然科学基金青年项目), 2025.9 - 2028.8.
 
 
-# 🤝 Professional Service
+# 🤝 Service
 {: id="-professional-service"}
 
 - **Special Session Chair**, IEEE Conference on Integrated Sensing and Communications (ISAC), 2026.
