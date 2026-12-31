@@ -23,6 +23,17 @@ I enjoy collaborating with students and colleagues on problems that connect math
 
 **🔥 [Join my group](#-research-group){: target="_self"}.** We welcome students with a strong foundation in mathematics and signal processing, an interest in communications or computer vision, and experience with Python or C++. If you are interested, please email me at [leixie@seu.edu.cn](mailto:leixie@seu.edu.cn). 
 
+📖 Experience
+------
+
+- *2024.5-Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
+
+- *2021.9–2024.4* &nbsp; **Postdoctoral Fellow**, Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China.
+
+- *2016.9–2021.6* &nbsp; **Ph.D. in Signal and Information Processing**, University of Electronic Science and Technology of China, Chengdu, China.
+
+- *2012.9–2016.6* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
+
 个人简介
 ------
 
@@ -265,17 +276,6 @@ Students are grouped by year of entry and listed alphabetically by family name.
 - *2024* &nbsp; Overseas Talent Program, Ministry of Education (教育部海外引才专项计划).
 - *2024* &nbsp; Zijin Young Scholar, Southeast University and Huawei (东南大学–华为“紫金青年学者”).
 
-
-# 📖 Experience
-{: id="-educations"}
-
-- *2024.5-Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
-
-- *2021.9–2024.4* &nbsp; **Postdoctoral Fellow**, Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China.
-
-- *2016.9–2021.6* &nbsp; **Ph.D. in Signal and Information Processing**, University of Electronic Science and Technology of China, Chengdu, China.
-
-- *2012.9–2016.6* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
 
 
 # 🔬 Funding
