@@ -21,7 +21,7 @@ I received my B.E. in Electronic Information Engineering in 2016 and my Ph.D. in
 
 I enjoy collaborating with students and colleagues on problems that connect mathematical theory with engineering practice.
 
-**🔥 Join my group.** I welcome students interested in applying mathematics to machine learning, communications, and sensing. If you are interested, please feel free to contact me at [leixie@seu.edu.cn](mailto:leixie@seu.edu.cn). 
+**🔥 [Join my group](#-research-group){: target="_self"}.** We welcome students with a strong foundation in mathematics and signal processing, an interest in communications or computer vision, and experience with Python or C++. Students can lead research projects, present their work at conferences, and collaborate with academic and industry partners. If you are interested, please email me at [leixie@seu.edu.cn](mailto:leixie@seu.edu.cn). 
 
 
 # 🔥 News
@@ -145,6 +145,52 @@ We analyze how random data affect sensing in clutter and design pilots that maxi
 1. **L. Xie**, Z. He, and J. Tong, “A Fast Gridless Method for High Order Motion Parameter Estimation Based on PUMA,” *2020 15th IEEE International Conference on Signal Processing (ICSP)*, Beijing, China, 2020.
 
 </details>
+
+
+# 👥 Research Group
+{: id="-research-group" style="scroll-margin-top: 1.5rem;"}
+
+Our research group at Southeast University focuses on two main areas.
+
+## Research Interests
+
+- **Integrated Sensing and Communication (ISAC).** We investigate the fundamental limits and algorithm design of ISAC systems, with particular interests in sensing with random communication signals, cooperative sensing, target detection and tracking, and physical-layer security.
+
+- **Artificial Intelligence (AI).** We explore machine learning and multimodal intelligence, with applications in wireless communications, radar sensing, computer vision, and image quality assessment.
+
+## Master’s Students
+
+Students are grouped by year of entry and listed alphabetically by family name.
+
+<div style="display: flex; flex-wrap: wrap; gap: 0 2rem;" markdown="1">
+<div style="flex: 1 1 16rem;" markdown="1">
+
+### 2026 Cohort
+
+- Xinyu Jing (景心愉)
+- Bangjia Wang (汪帮家)
+- Peisen Wang (王培森)
+- Yasong Wang (王雅颂)
+- Xuyang Yao (姚旭阳)
+
+</div>
+<div style="flex: 1 1 16rem;" markdown="1">
+
+### 2025 Cohort
+
+- Qiyuan He (何其原)
+- Wei Tan (谭炜)
+- Mingzhe Wang (王明哲)
+- Riyan Yang (杨日艳)
+- Chen Zhang (张陈)
+
+</div>
+</div>
+
+## Join Us
+
+We welcome students with a strong foundation in mathematics and signal processing, an interest in communications or computer vision, and experience with Python or C++. Students can lead research projects, present their work at conferences, and collaborate with academic and industry partners.
+
 
 
 # 🎖 Honors and Awards
