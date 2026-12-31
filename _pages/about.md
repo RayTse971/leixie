@@ -44,24 +44,24 @@ I enjoy collaborating with students and colleagues on problems that connect math
 
 {% comment %}
 Venue metrics. Update the entries here once per venue. Repeated papers reuse the same labels.
-CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 JIF (released June 2026).
+CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 IF (released June 2026).
 {% endcomment %}
 {% assign ccf_list = "https://lib.zjgsu.edu.cn/_upload/article/files/f5/b1/f4f7201343b88c0f10564f590ebe/854a3c68-36a6-4698-a359-5184d5e30a0c.pdf" %}
 {% assign ieee_list = "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-December-2026.pdf" %}
-{% capture vm_twc %}[CCF B]({{ ccf_list }}#page=11){: .vm-ccf title="CCF 2026 · TWC · Class B"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5j2ye5){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学1区"} [JIF 10.3]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Wireless Communications"}{% endcapture %}
-{% capture vm_tsp %}[CAS Zone 2 · Top](https://www.ablesci.com/journal/detail?id=DlZOop){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [JIF 5.5]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Signal Processing"}{% endcapture %}
-{% capture vm_tcom %}[CCF B]({{ ccf_list }}#page=11){: .vm-ccf title="CCF 2026 · TCOM · Class B"} [CAS Zone 2 · Top](https://www.ablesci.com/journal/detail?id=5j2Y45){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [JIF 8.4]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Communications"}{% endcapture %}
-{% capture vm_sigpro %}[CCF C]({{ ccf_list }}#page=46){: .vm-ccf title="CCF 2026 · SIGPRO · Class C"} [CAS Zone 2](https://www.ablesci.com/journal/detail?id=rwRgYD){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [JIF 3.7](https://www.sciencedirect.com/journal/signal-processing){: .vm-jif title="2025 Journal Impact Factor · Signal Processing"}{% endcapture %}
-{% capture vm_wcl %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=5mx9jp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学3区"} [JIF 5.1]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Wireless Communications Letters"}{% endcapture %}
-{% capture vm_tvt %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=5yNAED){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [JIF 7.5]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Vehicular Technology"}{% endcapture %}
-{% capture vm_jsac %}[CCF A]({{ ccf_list }}#page=10){: .vm-ccf title="CCF 2026 · JSAC · Class A"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5JqKGp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学1区"} [JIF 16.8]({{ ieee_list }}#page=1){: .vm-jif title="2025 Journal Impact Factor · IEEE Journal on Selected Areas in Communications"}{% endcapture %}
-{% capture vm_tim %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=DbG7nr){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [JIF 7.0]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Instrumentation and Measurement"}{% endcapture %}
-{% capture vm_wcm %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=rvR2lr){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [JIF 13.4]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Wireless Communications"}{% endcapture %}
-{% capture vm_cl %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=p3geZp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学3区"} [JIF 4.5]({{ ieee_list }}#page=1){: .vm-jif title="2025 Journal Impact Factor · IEEE Communications Letters"}{% endcapture %}
-{% capture vm_sensors %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=DGLAbr){: .vm-cas title="CAS 2025 · Multidisciplinary Sciences · 综合性期刊3区"} [JIF 4.5]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Sensors Journal"}{% endcapture %}
-{% capture vm_tgrs %}[CCF B]({{ ccf_list }}#page=68){: .vm-ccf title="CCF 2026 · TGRS · Class B"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5EBZBD){: .vm-cas title="CAS 2025 · Earth Sciences · 地球科学1区"} [JIF 9.4]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Geoscience and Remote Sensing"}{% endcapture %}
-{% capture vm_taes %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=p1w7jD){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [JIF 7.0]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Aerospace and Electronic Systems"}{% endcapture %}
-{% capture vm_ietrsn %}[CAS Zone 4](https://www.ablesci.com/journal/detail?id=DYQvxD){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学4区"} [JIF 1.5](https://ietresearch.onlinelibrary.wiley.com/journal/17518792){: .vm-jif title="2025 Journal Impact Factor · IET Radar, Sonar &amp; Navigation"}{% endcapture %}
+{% capture vm_twc %}[CCF B]({{ ccf_list }}#page=11){: .vm-ccf title="CCF 2026 · TWC · Class B"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5j2ye5){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学1区"} [IF 10.3]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Wireless Communications"}{% endcapture %}
+{% capture vm_tsp %}[CAS Zone 2 · Top](https://www.ablesci.com/journal/detail?id=DlZOop){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [IF 5.5]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Signal Processing"}{% endcapture %}
+{% capture vm_tcom %}[CCF B]({{ ccf_list }}#page=11){: .vm-ccf title="CCF 2026 · TCOM · Class B"} [CAS Zone 2 · Top](https://www.ablesci.com/journal/detail?id=5j2Y45){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [IF 8.4]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Communications"}{% endcapture %}
+{% capture vm_sigpro %}[CCF C]({{ ccf_list }}#page=46){: .vm-ccf title="CCF 2026 · SIGPRO · Class C"} [CAS Zone 2](https://www.ablesci.com/journal/detail?id=rwRgYD){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [IF 3.7](https://www.sciencedirect.com/journal/signal-processing){: .vm-jif title="2025 Journal Impact Factor · Signal Processing"}{% endcapture %}
+{% capture vm_wcl %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=5mx9jp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学3区"} [IF 5.1]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Wireless Communications Letters"}{% endcapture %}
+{% capture vm_tvt %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=5yNAED){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [IF 7.5]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Vehicular Technology"}{% endcapture %}
+{% capture vm_jsac %}[CCF A]({{ ccf_list }}#page=10){: .vm-ccf title="CCF 2026 · JSAC · Class A"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5JqKGp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学1区"} [IF 16.8]({{ ieee_list }}#page=1){: .vm-jif title="2025 Journal Impact Factor · IEEE Journal on Selected Areas in Communications"}{% endcapture %}
+{% capture vm_tim %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=DbG7nr){: .vm-cas title="CAS 2025 · Engineering and Technology · 工程技术2区"} [IF 7.0]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Instrumentation and Measurement"}{% endcapture %}
+{% capture vm_wcm %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=rvR2lr){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [IF 13.4]({{ ieee_list }}#page=3){: .vm-jif title="2025 Journal Impact Factor · IEEE Wireless Communications"}{% endcapture %}
+{% capture vm_cl %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=p3geZp){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学3区"} [IF 4.5]({{ ieee_list }}#page=1){: .vm-jif title="2025 Journal Impact Factor · IEEE Communications Letters"}{% endcapture %}
+{% capture vm_sensors %}[CAS Zone 3](https://www.ablesci.com/journal/detail?id=DGLAbr){: .vm-cas title="CAS 2025 · Multidisciplinary Sciences · 综合性期刊3区"} [IF 4.5]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Sensors Journal"}{% endcapture %}
+{% capture vm_tgrs %}[CCF B]({{ ccf_list }}#page=68){: .vm-ccf title="CCF 2026 · TGRS · Class B"} [CAS Zone 1 · Top](https://www.ablesci.com/journal/detail?id=5EBZBD){: .vm-cas title="CAS 2025 · Earth Sciences · 地球科学1区"} [IF 9.4]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Geoscience and Remote Sensing"}{% endcapture %}
+{% capture vm_taes %}[CAS Zone 2](https://www.ablesci.com/journal/detail?id=p1w7jD){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学2区"} [IF 7.0]({{ ieee_list }}#page=2){: .vm-jif title="2025 Journal Impact Factor · IEEE Transactions on Aerospace and Electronic Systems"}{% endcapture %}
+{% capture vm_ietrsn %}[CAS Zone 4](https://www.ablesci.com/journal/detail?id=DYQvxD){: .vm-cas title="CAS 2025 · Computer Science · 计算机科学4区"} [IF 1.5](https://ietresearch.onlinelibrary.wiley.com/journal/17518792){: .vm-jif title="2025 Journal Impact Factor · IET Radar, Sonar &amp; Navigation"}{% endcapture %}
 {% capture vm_iclr %}[CCF A]({{ ccf_list }}#page=57){: .vm-ccf title="CCF 2026 · ICLR · Class A"}{% endcapture %}
 {% capture vm_icc %}[CCF C]({{ ccf_list }}#page=15){: .vm-ccf title="CCF 2026 · ICC · Class C"}{% endcapture %}
 {% capture vm_wcnc %}[CCF C]({{ ccf_list }}#page=15){: .vm-ccf title="CCF 2026 · WCNC · Class C"}{% endcapture %}
@@ -101,7 +101,7 @@ CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 JIF (released Ju
 }
 </style>
 
-<p class="venue-key">Venue metrics &nbsp;·&nbsp; CCF 2026 &nbsp;·&nbsp; CAS 2025 (broad category) &nbsp;·&nbsp; 2025 Journal Impact Factor (JIF)</p>
+<p class="venue-key">Venue metrics &nbsp;·&nbsp; CCF 2026 &nbsp;·&nbsp; CAS 2025 (broad category) &nbsp;·&nbsp; 2025 Journal Impact Factor (IF)</p>
 
 
 ## [OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning](https://arxiv.org/abs/2612.38465)
@@ -109,7 +109,7 @@ CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 JIF (released Ju
 
 Chenghao Li, Liangjiang Chen, Yasong Wang, Xiwei Zhang, Kunming Luo, Fanman Meng, and **Lei Xie**†
 
-*International Conference on Learning Representations* (**ICLR**), 2027.<br>{{ vm_iclr }}
+*International Conference on Learning Representations* (**ICLR**, AI三大顶会), 2027.<br>{{ vm_iclr }}
 
 Users describe a new evaluation criterion in natural language. OASIS identifies relevant visual evidence and scores images without retraining the model.
 
@@ -121,7 +121,7 @@ Users describe a new evaluation criterion in natural language. OASIS identifies 
 
 **Lei Xie**, Fan Liu, Shenghui Song, and Shi Jin
 
-*IEEE Transactions on Wireless Communications* (**IEEE TWC**), vol. 25, pp. 26385–26401, 2026.<br>{{ vm_twc }}
+*IEEE Transactions on Wireless Communications* (**IEEE TWC**, 无线通信领域顶刊), vol. 25, pp. 26385–26401, 2026.<br>{{ vm_twc }}
 
 We show how a bistatic receiver can detect targets by combining known pilots with the statistical information in unknown data symbols, without decoding the payload.
 
@@ -133,7 +133,7 @@ We show how a bistatic receiver can detect targets by combining known pilots wit
 
 **Lei Xie**, Hengtao He, Yifeng Xiong, Fan Liu, and Shi Jin
 
-*IEEE Transactions on Signal Processing* (**IEEE TSP**), vol. 74, pp. 4273–4289, 2026.<br>{{ vm_tsp }}
+*IEEE Transactions on Signal Processing* (**IEEE TSP**，信号处理领域顶刊), vol. 74, pp. 4273–4289, 2026.<br>{{ vm_tsp }}
 
 We analyze how random data affect sensing in clutter and design pilots that maximize the signal-to-clutter-plus-noise ratio for a given payload or on average across payloads.
 
