@@ -1,58 +1,196 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Lei Xie, Associate Professor, School of Cyber Science and Engineering, Southeast University."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+<span class="anchor" id="about-me"></span>
 
-<span class='anchor' id='about-me'></span>
+Welcome! 👋
+------
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. Suspendisse condimentum, libero vel tempus mattis, risus risus vulputate libero, elementum fermentum mi neque vel nisl. Maecenas facilisis maximus dignissim. Curabitur mattis vulputate dui, tincidunt varius libero luctus eu. Mauris mauris nulla, scelerisque eget massa id, tincidunt congue felis. Sed convallis tempor ipsum rhoncus viverra. Pellentesque nulla orci, accumsan volutpat fringilla vitae, maximus sit amet tortor. Aliquam ultricies odio ut volutpat scelerisque. Donec nisl nisl, porttitor vitae pharetra quis, fringilla sed mi. Fusce pretium dolor ut aliquam consequat. Cras volutpat, tellus accumsan mattis molestie, nisl lacus tempus massa, nec malesuada tortor leo vel quam. Aliquam vel ex consectetur, vehicula leo nec, efficitur eros. Donec convallis non urna quis feugiat.
+Hi, I’m **Lei Xie (谢磊)**, an associate professor in the School of Cyber Science and Engineering at **Southeast University**, Nanjing, China.
 
-My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+My research focuses on **integrated sensing and communication (ISAC)**. I use signal processing and machine learning to study how wireless networks can detect and track targets while transmitting data. My interests also include wireless communications, radar signal processing, physical-layer security, and computer vision.
+
+I received my B.E. in Electronic Information Engineering in 2016 and my Ph.D. in Signal and Information Processing in 2021, both from the University of Electronic Science and Technology of China (UESTC). From 2021 to 2024, I was a postdoctoral fellow in the Department of Electronic and Computer Engineering at the Hong Kong University of Science and Technology (HKUST).
+
+I enjoy collaborating with students and colleagues on problems that connect mathematical theory with engineering practice.
+
+**🔥 Join my group.** I welcome students interested in applying mathematics to machine learning, communications, and sensing. If you are interested, please feel free to contact me at [leixie@seu.edu.cn](mailto:leixie@seu.edu.cn). 
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+{: id="-news"}
 
-# 📝 Publications 
+- *2026.12* &nbsp;🎉 Our paper on [OASIS](https://arxiv.org/abs/2612.38465) was accepted at **ICLR 2027**.
+- *2026.10* &nbsp;🎉 Our paper on [Bistatic target detection by exploiting both deterministic pilots and unknown random data payloads](https://doi.org/10.1109/TWC.2026.3745586) was accepted by **IEEE TWC**.
+- *2026.09* &nbsp;🎉 Our paper on [Adaptive matched filtering for sensing with communication signals in cluttered environments](https://doi.org/10.1109/TSP.2026.3731816) was accepted by **IEEE TSP**.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2016</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
 
-[Deep Residual Learning for Image Recognition](https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf)
+# 📝 Publications
+{: id="-publications"}
 
-**Kaiming He**, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+20 journal articles · 13 conference papers · [Google Scholar](https://scholar.google.com.hk/citations?user=wlufSaIAAAAJ&hl=zh-CN)
+{% if site.show_scholar_stats %} · Citations <span id="total_cit">—</span>{% else %}<span id="total_cit" hidden></span>{% endif %}
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-</div>
-</div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+## [OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning](https://arxiv.org/abs/2612.38465)
+{: id="oasis"}
+
+Chenghao Li, Liangjiang Chen, Yasong Wang, Xiwei Zhang, Kunming Luo, Fanman Meng, and **Lei Xie**†
+
+*International Conference on Learning Representations* (**ICLR**), 2027.
+
+Users describe a new evaluation criterion in natural language. OASIS identifies relevant visual evidence and scores images without retraining the model.
+
+[**PDF**](https://arxiv.org/pdf/2612.38465) · [**arXiv**](https://arxiv.org/abs/2612.38465)
+
+
+## [Bistatic Target Detection by Exploiting Both Deterministic Pilots and Unknown Random Data Payloads](https://doi.org/10.1109/TWC.2026.3745586)
+{: id="bistatic"}
+
+**Lei Xie**, Fan Liu, Shenghui Song, and Shi Jin
+
+*IEEE Transactions on Wireless Communications* (**IEEE TWC**), vol. 25, pp. 26385–26401, 2026.
+
+We show how a bistatic receiver can detect targets by combining known pilots with the statistical information in unknown data symbols, without decoding the payload.
+
+[**PDF**](https://arxiv.org/pdf/2508.18728) · [**arXiv**](https://arxiv.org/abs/2508.18728) · [**IEEE Xplore**](https://doi.org/10.1109/TWC.2026.3745586)
+
+
+## [Adaptive Matched Filtering for Sensing With Communication Signals in Cluttered Environments](https://doi.org/10.1109/TSP.2026.3731816)
+{: id="filtering"}
+
+**Lei Xie**, Hengtao He, Yifeng Xiong, Fan Liu, and Shi Jin
+
+*IEEE Transactions on Signal Processing* (**IEEE TSP**), vol. 74, pp. 4273–4289, 2026.
+
+We analyze how random data affect sensing in clutter and design pilots that maximize the signal-to-clutter-plus-noise ratio for a given payload or on average across payloads.
+
+[**PDF**](https://arxiv.org/pdf/2512.08157) · [**arXiv**](https://arxiv.org/abs/2512.08157) · [**IEEE Xplore**](https://doi.org/10.1109/TSP.2026.3731816)
+
+
+<details markdown="1">
+<summary style="cursor:pointer; padding:0.7em 0; color:#174a8b;"><strong>More Journal Articles (18)</strong></summary>
+
+1. Z. Wang, B. Tan, M. Valkama, **L. Xie**, and Q. Wan, “Decentralized Indoor Direct Localization with Multiple Wi-Fi Access Points,” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 3091–3105, 2026.
+
+1. **L. Xie**, F. Liu, J. Luo, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE Transactions on Communications*, vol. 73, no. 10, pp. 9437–9452, Oct. 2025.
+
+1. **L. Xie**, H. He, S. Song, and Y. C. Eldar, “Model-Driven Sensing-Node Selection and Power Allocation for Tracking Maneuvering Targets in Perceptive Mobile Networks,” *IEEE Transactions on Wireless Communications*, vol. 24, no. 9, pp. 7822–7838, Sept. 2025.
+
+1. J. Shi, X. Yao, Z. Wang, Z. Cheng, and **L. Xie**, “Reduced-dimension STAP method for conformal array based on sequential convex programming,” *Signal Processing*, vol. 228, Art. no. 109745, 2025.
+
+1. W. Zhuang, Y. Mao, H. He, **L. Xie**, S. Song, Y. Ge, and Z. Ding, “Approximate Message Passing-Enhanced Graph Neural Network for OTFS Data Detection,” *IEEE Wireless Communications Letters*, vol. 13, no. 7, pp. 1913–1917, July 2024.
+
+1. Z. Wang, Y. Sun, **L. Xie**, and Q. Wan, “An Iterative Direct Position Determination Approach Based on Doppler Frequency Shifts,” *IEEE Transactions on Vehicular Technology*, vol. 73, no. 2, pp. 2431–2443, Feb. 2024.
+
+1. **L. Xie**, S. Song, and K. B. Letaief, “Networked Sensing with AI-Empowered Interference Management: Exploiting Macro-Diversity and Array Gain in Perceptive Mobile Networks,” *IEEE Journal on Selected Areas in Communications*, vol. 41, no. 12, pp. 3863–3877, Dec. 2023.
+
+1. Z. Wang, **L. Xie**, and Q. Wan, “Beamspace Joint Azimuth, Elevation and Delay Estimation for Large-Scale MIMO-OFDM System,” *IEEE Transactions on Instrumentation and Measurement*, vol. 72, pp. 1–12, Apr. 2023.
+
+1. **L. Xie**, S. Song, Y. C. Eldar, and K. B. Letaief, “Collaborative Sensing in Perceptive Mobile Networks: Opportunities and Challenges,” *IEEE Wireless Communications*, vol. 30, no. 1, pp. 16–23, Feb. 2023. **🔥 IEEE WCM Popular Paper**
+
+1. Z. Wang, K. Hao, Y. Sun, **L. Xie**, and Q. Wan, “A Computationally Efficient Direct Position Determination Algorithm Based on OFDM System,” *IEEE Communications Letters*, vol. 27, no. 3, pp. 841–845, Mar. 2023.
+
+1. **L. Xie**, P. Wang, S. Song, and K. B. Letaief, “Perceptive Mobile Network with Distributed Target Monitoring Terminals: Leaking Communication Energy for Sensing,” *IEEE Transactions on Wireless Communications*, vol. 21, no. 12, pp. 10193–10207, Dec. 2022.
+
+1. Z. Wang, Y. Sun, Q. Wan, **L. Xie**, and N. Liu, “An Iterative Direct Position Determination Approach Based on Doppler Frequency Shifts,” *IEEE Sensors Journal*, vol. 22, no. 22, pp. 21885–21898, Nov. 2022.
+
+1. **L. Xie**, Z. He, J. Tong, T. Liu, J. Li, and J. Xi, “Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter,” *IEEE Transactions on Geoscience and Remote Sensing*, vol. 60, pp. 1–16, Jan. 2022.
+
+1. W. Peng, **L. Xie**†, J. Shi, T. Gu, and Z. He, “Beampattern Synthesis using Quantized Phase Control via Multi-point Iterative Gradient Descent,” *IEEE Communications Letters*, vol. 26, no. 3, pp. 647–651, Mar. 2022.
+
+1. J. Shi, **L. Xie**†, Z. Cheng, Z. He, and W. Zhang, “Angle-Doppler Channel Selection Method for Reduced-Dimension STAP based on Sequential Convex Programming,” *IEEE Communications Letters*, vol. 25, no. 9, pp. 3080–3084, Sept. 2021.
+
+1. **L. Xie**, Z. He, J. Tong, and W. Zhang, “A Recursive Angle-Doppler Channel Selection Method for Reduced-Dimension Space-Time Adaptive Processing,” *IEEE Transactions on Aerospace and Electronic Systems*, vol. 56, no. 5, pp. 3985–4000, Oct. 2020. **🔥 IEEE TAES Popular Paper**
+
+1. **L. Xie**, Z. He, J. Tong, J. Li, and H. Li, “Transmitter polarization optimization for space-time adaptive processing with diversely polarized antenna array,” *Signal Processing*, vol. 169, Art. no. 107401, 2020.
+
+1. **L. Xie**, Z. He, J. Tong, H. Li, and L. Lin, “Fast long-time coherent integration algorithm for detecting manoeuvring targets with high-order motion parameters based on GKT and ISCPF,” *IET Radar, Sonar & Navigation*, vol. 13, no. 8, pp. 1313–1322, 2019.
+
+</details>
+
+
+<details markdown="1">
+<summary style="cursor:pointer; padding:0.7em 0; color:#174a8b;"><strong>More Conference Papers (12)</strong></summary>
+
+1. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **L. Xie**†, “Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems,” *2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)*, Singapore, 2026.
+
+1. **L. Xie**, G. Shen, G. Li, and L. Chen, “Ergodic Secrecy Rate of Movable Antenna-Aided MIMOME Systems with Statistical ECSI,” *2026 IEEE 14th Sensor Array and Multichannel Signal Processing Workshop (SAM)*, Shenzhen, China, 2026.
+
+1. **L. Xie**, H. He, S. Song, S. Jin, and K. B. Letaief, “Unlocking Bistatic Target Detection for ISAC: Synergizing Deterministic Pilots and Unknown Random Data Payloads,” *IEEE International Conference on Communications (ICC)*, Glasgow, UK, 2026.
+
+1. P. Wang, Y. Lin, **L. Xie**, W. Mei, and J. Fang, “Sensing Mutual Information for Target-Mounted IRS-Enabled Wireless Sensing,” *2025 IEEE 102nd Vehicular Technology Conference (VTC2025-Fall)*, Chengdu, China, 2025.
+
+1. **L. Xie**, F. Liu, Z. Xie, Z. Jiang, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE International Conference on Communications (ICC)*, Denver, USA, 2024.
+
+1. **L. Xie**, S. Song, and Y. C. Eldar, “Model-driven Sensing Node Selection for Maneuvering Target Tracking,” *IEEE Wireless Communications and Networking Conference (WCNC)*, Dubai, UAE, 2024.
+
+1. Y. Xu, D. Xu, **L. Xie**, and S. Song, “Joint BS Selection, User Association, and Beamforming Design for Network Integrated Sensing and Communication,” *IEEE Global Communications Conference (GLOBECOM)*, 2023.
+
+1. Y. Xu, **L. Xie**, D. Xu, and S. Song, “Fundamental Limits and Base Station Selection for Collaborative Sensing in Perceptive Mobile Network,” *IEEE International Mediterranean Conference on Communications and Networking (MeditCom)*, 2023.
+
+1. **L. Xie**, X. Yu, and S. Song, “Intelligent Reflecting Surface-Aided Maneuvering Target Sensing: True Velocity Estimation,” *IEEE International Symposium on Wireless Communication Systems (ISWCS)*, 2022.
+
+1. **L. Xie** and S. Song, “Iterative sparse recovery based passive localization in perceptive mobile networks,” *Proceedings of the 1st ACM MobiCom Workshop on Integrated Sensing and Communications Systems*, 2022.
+
+1. **L. Xie**, P. Li, X. Su, J. Tong, Z. He, and W. Zhang, “Reduced-dimension space-time adaptive processing in the presence of multiple targets,” *IEEE International Geoscience and Remote Sensing Symposium (IGARSS)*, Brussels, Belgium, 2021.
+
+1. **L. Xie**, Z. He, and J. Tong, “A Fast Gridless Method for High Order Motion Parameter Estimation Based on PUMA,” *2020 15th IEEE International Conference on Signal Processing (ICSP)*, Beijing, China, 2020.
+
+</details>
+
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+{: id="-honors-and-awards"}
 
-# 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026* &nbsp; Youth Science and Technology Award, Jiangsu Cyberspace Security Society (江苏省网络空间安全学会青年科技奖).
+- *2026* &nbsp; Outstanding Undergraduate Mentor, Southeast University (东南大学优秀本科生导师).
+- *2025* &nbsp; Exemplary Reviewer, *IEEE Wireless Communications Letters*.
+- *2025* &nbsp; Outstanding Reviewer, *Journal of Radars*, 2024–2025 (《雷达学报》优秀审稿专家).
+- *2024* &nbsp; Overseas Talent Program, Ministry of Education (教育部海外引才专项计划).
+- *2024* &nbsp; Zijin Young Scholar, Southeast University and Huawei (东南大学–华为“紫金青年学者”).
 
-# 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
+# 📖 Education and Experience
+{: id="-educations"}
+
+- *Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
+
+- *2021–2024* &nbsp; **Postdoctoral Fellow**, Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China.
+
+- *2016–2021* &nbsp; **Ph.D. in Signal and Information Processing**, University of Electronic Science and Technology of China, Chengdu, China.
+
+- *2012–2016* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
+
+
+# 🔬 Research Grants
+{: id="-research-grants"}
+
+- **Principal Investigator**, Young Scientists Fund, National Natural Science Foundation of China (国家自然科学基金青年项目).
+
+- **Principal Investigator**, Young Scientists Fund, Basic Research Program of Jiangsu Province (江苏省自然科学基金青年项目).
+
+
+# 🤝 Professional Service
+{: id="-professional-service"}
+
+- **Special Session Chair**, IEEE Conference on Integrated Sensing and Communications (ISAC), 2026.
+
+- **Special Session Co-Chair**, IEEE Sensor Array and Multichannel Signal Processing Workshop (SAM), 2026.
+
+- **Session Chair**, IEEE International Conference on Communications (ICC), 2026.
+
+- **Technical Program Committee Member**, IEEE ICC 2027, IEEE ICC 2026, and the IEEE VTC 2025-Fall Workshop.
+
+- **Guest Editor**, *Electronics*, MDPI.
+
+- **Reviewer** for IEEE JSAC, IEEE TSP, IEEE JSTSP, IEEE TWC, IEEE TCOM, and other journals.
+
+- **Member**, IEEE.
