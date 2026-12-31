@@ -215,7 +215,7 @@ We analyze how random data affect sensing in clutter and design pilots that maxi
 # 👥 Group
 {: id="-research-group" style="scroll-margin-top: 1.5rem;"}
 
-Our research group at Southeast University focuses on two main areas.
+Our research group focuses on two main areas.
 
 ## Research Interests
 
@@ -280,9 +280,9 @@ Students are grouped by year of entry and listed alphabetically by family name.
 # 🔬 Funding
 {: id="-research-grants"}
 
-- **Principal Investigator**, National Natural Science Foundation of China (国家自然科学基金青年项目), 2026.1 - 2028.12.
+- **Principal Investigator**, National Natural Science Foundation of China (国家自然科学基金青年项目), 2026.1-2028.12.
 
-- **Principal Investigator**, Basic Research Program of Jiangsu Province (江苏省自然科学基金青年项目), 2025.9 - 2028.8.
+- **Principal Investigator**, Basic Research Program of Jiangsu Province (江苏省自然科学基金青年项目), 2025.9-2028.8.
 
 
 # 🤝 Service
