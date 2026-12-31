@@ -9,17 +9,17 @@ main:
   - title: "Publications"
     url: "#-publications"
 
-  - title: "Research Group"
+  - title: "Group"
     url: "#-research-group"
 
-  - title: "Honors and Awards"
+  - title: "Awards"
     url: "#-honors-and-awards"
 
-  - title: "Education and Experience"
+  - title: "Experience"
     url: "#-educations"
 
-  - title: "Research Grants"
+  - title: "Project"
     url: "#-research-grants"
 
-  - title: "Professional Service"
+  - title: "Service"
     url: "#-professional-service"
