@@ -107,7 +107,7 @@ CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 IF (released Jun
 ## [OASIS: An Open-dimension Assessment System for Image Scoring via Definition-Driven Visual Evidence Learning](https://arxiv.org/abs/2612.38465)
 {: id="oasis"}
 
-Chenghao Li, Liangjiang Chen, Yasong Wang, Xiwei Zhang, Kunming Luo, Fanman Meng, and **Lei Xie**†
+Chenghao Li, Liangjiang Chen, Yasong Wang, Xiwei Zhang, Kunming Luo, Fanman Meng, and **<u>Lei Xie</u>**†
 
 *International Conference on Learning Representations* (**ICLR**, AI三大顶会), 2027.<br>{{ vm_iclr }}
 
@@ -119,7 +119,7 @@ Users describe a new evaluation criterion in natural language. OASIS identifies 
 ## [Bistatic Target Detection by Exploiting Both Deterministic Pilots and Unknown Random Data Payloads](https://doi.org/10.1109/TWC.2026.3745586)
 {: id="bistatic"}
 
-**Lei Xie**, Fan Liu, Shenghui Song, and Shi Jin
+**<u>Lei Xie</u>**, Fan Liu, Shenghui Song, and Shi Jin
 
 *IEEE Transactions on Wireless Communications* (**IEEE TWC**, 无线通信领域顶刊), vol. 25, pp. 26385–26401, 2026.<br>{{ vm_twc }}
 
@@ -131,7 +131,7 @@ We show how a bistatic receiver can detect targets by combining known pilots wit
 ## [Adaptive Matched Filtering for Sensing With Communication Signals in Cluttered Environments](https://doi.org/10.1109/TSP.2026.3731816)
 {: id="filtering"}
 
-**Lei Xie**, Hengtao He, Yifeng Xiong, Fan Liu, and Shi Jin
+**<u>Lei Xie</u>**, Hengtao He, Yifeng Xiong, Fan Liu, and Shi Jin
 
 *IEEE Transactions on Signal Processing* (**IEEE TSP**，信号处理领域顶刊), vol. 74, pp. 4273–4289, 2026.<br>{{ vm_tsp }}
 
@@ -143,41 +143,41 @@ We analyze how random data affect sensing in clutter and design pilots that maxi
 <details markdown="1">
 <summary style="cursor:pointer; padding:0.7em 0; color:#174a8b;"><strong>More Journal Articles (18)</strong></summary>
 
-1. Z. Wang, B. Tan, M. Valkama, **L. Xie**, and Q. Wan, “Decentralized Indoor Direct Localization with Multiple Wi-Fi Access Points,” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 3091–3105, 2026.<br>{{ vm_twc }}
+1. Z. Wang, B. Tan, M. Valkama, **<u>L. Xie</u>**, and Q. Wan, “Decentralized Indoor Direct Localization with Multiple Wi-Fi Access Points,” *IEEE Transactions on Wireless Communications*, vol. 25, pp. 3091–3105, 2026.<br>{{ vm_twc }}
 
-1. **L. Xie**, F. Liu, J. Luo, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE Transactions on Communications*, vol. 73, no. 10, pp. 9437–9452, Oct. 2025.<br>{{ vm_tcom }}
+1. **<u>L. Xie</u>**, F. Liu, J. Luo, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE Transactions on Communications*, vol. 73, no. 10, pp. 9437–9452, Oct. 2025.<br>{{ vm_tcom }}
 
-1. **L. Xie**, H. He, S. Song, and Y. C. Eldar, “Model-Driven Sensing-Node Selection and Power Allocation for Tracking Maneuvering Targets in Perceptive Mobile Networks,” *IEEE Transactions on Wireless Communications*, vol. 24, no. 9, pp. 7822–7838, Sept. 2025.<br>{{ vm_twc }}
+1. **<u>L. Xie</u>**, H. He, S. Song, and Y. C. Eldar, “Model-Driven Sensing-Node Selection and Power Allocation for Tracking Maneuvering Targets in Perceptive Mobile Networks,” *IEEE Transactions on Wireless Communications*, vol. 24, no. 9, pp. 7822–7838, Sept. 2025.<br>{{ vm_twc }}
 
-1. J. Shi, X. Yao, Z. Wang, Z. Cheng, and **L. Xie**, “Reduced-dimension STAP method for conformal array based on sequential convex programming,” *Signal Processing*, vol. 228, Art. no. 109745, 2025.<br>{{ vm_sigpro }}
+1. J. Shi, X. Yao, Z. Wang, Z. Cheng, and **<u>L. Xie</u>**, “Reduced-dimension STAP method for conformal array based on sequential convex programming,” *Signal Processing*, vol. 228, Art. no. 109745, 2025.<br>{{ vm_sigpro }}
 
-1. W. Zhuang, Y. Mao, H. He, **L. Xie**, S. Song, Y. Ge, and Z. Ding, “Approximate Message Passing-Enhanced Graph Neural Network for OTFS Data Detection,” *IEEE Wireless Communications Letters*, vol. 13, no. 7, pp. 1913–1917, July 2024.<br>{{ vm_wcl }}
+1. W. Zhuang, Y. Mao, H. He, **<u>L. Xie</u>**, S. Song, Y. Ge, and Z. Ding, “Approximate Message Passing-Enhanced Graph Neural Network for OTFS Data Detection,” *IEEE Wireless Communications Letters*, vol. 13, no. 7, pp. 1913–1917, July 2024.<br>{{ vm_wcl }}
 
-1. Z. Wang, Y. Sun, **L. Xie**, N. Liu, and Q. Wan, “An Iterative Direct Position Determination Approach Based on Doppler Frequency Shifts,” *IEEE Transactions on Vehicular Technology*, vol. 73, no. 2, pp. 2431–2443, Feb. 2024.<br>{{ vm_tvt }}
+1. Z. Wang, Y. Sun, **<u>L. Xie</u>**, N. Liu, and Q. Wan, “An Iterative Direct Position Determination Approach Based on Doppler Frequency Shifts,” *IEEE Transactions on Vehicular Technology*, vol. 73, no. 2, pp. 2431–2443, Feb. 2024.<br>{{ vm_tvt }}
 
-1. **L. Xie**, S. Song, and K. B. Letaief, “Networked Sensing with AI-Empowered Interference Management: Exploiting Macro-Diversity and Array Gain in Perceptive Mobile Networks,” *IEEE Journal on Selected Areas in Communications*, vol. 41, no. 12, pp. 3863–3877, Dec. 2023.<br>{{ vm_jsac }}
+1. **<u>L. Xie</u>**, S. Song, and K. B. Letaief, “Networked Sensing with AI-Empowered Interference Management: Exploiting Macro-Diversity and Array Gain in Perceptive Mobile Networks,” *IEEE Journal on Selected Areas in Communications*, vol. 41, no. 12, pp. 3863–3877, Dec. 2023.<br>{{ vm_jsac }}
 
-1. Z. Wang, **L. Xie**, and Q. Wan, “Beamspace Joint Azimuth, Elevation and Delay Estimation for Large-Scale MIMO-OFDM System,” *IEEE Transactions on Instrumentation and Measurement*, vol. 72, pp. 1–12, Apr. 2023.<br>{{ vm_tim }}
+1. Z. Wang, **<u>L. Xie</u>**, and Q. Wan, “Beamspace Joint Azimuth, Elevation and Delay Estimation for Large-Scale MIMO-OFDM System,” *IEEE Transactions on Instrumentation and Measurement*, vol. 72, pp. 1–12, Apr. 2023.<br>{{ vm_tim }}
 
-1. **L. Xie**, S. Song, Y. C. Eldar, and K. B. Letaief, “Collaborative Sensing in Perceptive Mobile Networks: Opportunities and Challenges,” *IEEE Wireless Communications*, vol. 30, no. 1, pp. 16–23, Feb. 2023. **(🔥 IEEE WCM Popular Paper)**<br>{{ vm_wcm }}
+1. **<u>L. Xie</u>**, S. Song, Y. C. Eldar, and K. B. Letaief, “Collaborative Sensing in Perceptive Mobile Networks: Opportunities and Challenges,” *IEEE Wireless Communications*, vol. 30, no. 1, pp. 16–23, Feb. 2023. **(🔥 IEEE WCM Popular Paper)**<br>{{ vm_wcm }}
 
-1. Z. Wang, K. Hao, Y. Sun, **L. Xie**, and Q. Wan, “A Computationally Efficient Direct Position Determination Algorithm Based on OFDM System,” *IEEE Communications Letters*, vol. 27, no. 3, pp. 841–845, Mar. 2023.<br>{{ vm_cl }}
+1. Z. Wang, K. Hao, Y. Sun, **<u>L. Xie</u>**, and Q. Wan, “A Computationally Efficient Direct Position Determination Algorithm Based on OFDM System,” *IEEE Communications Letters*, vol. 27, no. 3, pp. 841–845, Mar. 2023.<br>{{ vm_cl }}
 
-1. **L. Xie**, P. Wang, S. Song, and K. B. Letaief, “Perceptive Mobile Network with Distributed Target Monitoring Terminals: Leaking Communication Energy for Sensing,” *IEEE Transactions on Wireless Communications*, vol. 21, no. 12, pp. 10193–10207, Dec. 2022.<br>{{ vm_twc }}
+1. **<u>L. Xie</u>**, P. Wang, S. Song, and K. B. Letaief, “Perceptive Mobile Network with Distributed Target Monitoring Terminals: Leaking Communication Energy for Sensing,” *IEEE Transactions on Wireless Communications*, vol. 21, no. 12, pp. 10193–10207, Dec. 2022.<br>{{ vm_twc }}
 
-1. Z. Wang, Y. Sun, Q. Wan, **L. Xie**, and N. Liu, “A Modest Power Consumption Maximum Likelihood Direct Position Determination Approach for Multiple Targets With Moving Sensor Arrays,” *IEEE Sensors Journal*, vol. 22, no. 22, pp. 21885–21898, Nov. 2022.<br>{{ vm_sensors }}
+1. Z. Wang, Y. Sun, Q. Wan, **<u>L. Xie</u>**, and N. Liu, “A Modest Power Consumption Maximum Likelihood Direct Position Determination Approach for Multiple Targets With Moving Sensor Arrays,” *IEEE Sensors Journal*, vol. 22, no. 22, pp. 21885–21898, Nov. 2022.<br>{{ vm_sensors }}
 
-1. **L. Xie**, Z. He, J. Tong, T. Liu, J. Li, and J. Xi, “Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter,” *IEEE Transactions on Geoscience and Remote Sensing*, vol. 60, pp. 1–16, Jan. 2022.<br>{{ vm_tgrs }}
+1. **<u>L. Xie</u>**, Z. He, J. Tong, T. Liu, J. Li, and J. Xi, “Regularized Covariance Estimation for Polarization Radar Detection in Compound Gaussian Sea Clutter,” *IEEE Transactions on Geoscience and Remote Sensing*, vol. 60, pp. 1–16, Jan. 2022.<br>{{ vm_tgrs }}
 
-1. W. Peng, **L. Xie**†, J. Shi, T. Gu, and Z. He, “Beampattern Synthesis using Quantized Phase Control via Multi-point Iterative Gradient Descent,” *IEEE Communications Letters*, vol. 26, no. 3, pp. 647–651, Mar. 2022.<br>{{ vm_cl }}
+1. W. Peng, **<u>L. Xie</u>**†, J. Shi, T. Gu, and Z. He, “Beampattern Synthesis using Quantized Phase Control via Multi-point Iterative Gradient Descent,” *IEEE Communications Letters*, vol. 26, no. 3, pp. 647–651, Mar. 2022.<br>{{ vm_cl }}
 
-1. J. Shi, **L. Xie**†, Z. Cheng, Z. He, and W. Zhang, “Angle-Doppler Channel Selection Method for Reduced-Dimension STAP based on Sequential Convex Programming,” *IEEE Communications Letters*, vol. 25, no. 9, pp. 3080–3084, Sept. 2021.<br>{{ vm_cl }}
+1. J. Shi, **<u>L. Xie</u>**†, Z. Cheng, Z. He, and W. Zhang, “Angle-Doppler Channel Selection Method for Reduced-Dimension STAP based on Sequential Convex Programming,” *IEEE Communications Letters*, vol. 25, no. 9, pp. 3080–3084, Sept. 2021.<br>{{ vm_cl }}
 
-1. **L. Xie**, Z. He, J. Tong, and W. Zhang, “A Recursive Angle-Doppler Channel Selection Method for Reduced-Dimension Space-Time Adaptive Processing,” *IEEE Transactions on Aerospace and Electronic Systems*, vol. 56, no. 5, pp. 3985–4000, Oct. 2020. **(🔥 IEEE TAES Popular Paper)**<br>{{ vm_taes }}
+1. **<u>L. Xie</u>**, Z. He, J. Tong, and W. Zhang, “A Recursive Angle-Doppler Channel Selection Method for Reduced-Dimension Space-Time Adaptive Processing,” *IEEE Transactions on Aerospace and Electronic Systems*, vol. 56, no. 5, pp. 3985–4000, Oct. 2020. **(🔥 IEEE TAES Popular Paper)**<br>{{ vm_taes }}
 
-1. **L. Xie**, Z. He, J. Tong, J. Li, and H. Li, “Transmitter polarization optimization for space-time adaptive processing with diversely polarized antenna array,” *Signal Processing*, vol. 169, Art. no. 107401, 2020.<br>{{ vm_sigpro }}
+1. **<u>L. Xie</u>**, Z. He, J. Tong, J. Li, and H. Li, “Transmitter polarization optimization for space-time adaptive processing with diversely polarized antenna array,” *Signal Processing*, vol. 169, Art. no. 107401, 2020.<br>{{ vm_sigpro }}
 
-1. **L. Xie**, Z. He, J. Tong, H. Li, and L. Lin, “Fast long-time coherent integration algorithm for detecting manoeuvring targets with high-order motion parameters based on GKT and ISCPF,” *IET Radar, Sonar & Navigation*, vol. 13, no. 8, pp. 1313–1322, 2019.<br>{{ vm_ietrsn }}
+1. **<u>L. Xie</u>**, Z. He, J. Tong, H. Li, and L. Lin, “Fast long-time coherent integration algorithm for detecting manoeuvring targets with high-order motion parameters based on GKT and ISCPF,” *IET Radar, Sonar & Navigation*, vol. 13, no. 8, pp. 1313–1322, 2019.<br>{{ vm_ietrsn }}
 
 </details>
 
@@ -185,29 +185,29 @@ We analyze how random data affect sensing in clutter and design pilots that maxi
 <details markdown="1">
 <summary style="cursor:pointer; padding:0.7em 0; color:#174a8b;"><strong>More Conference Papers (12)</strong></summary>
 
-1. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **L. Xie**†, “Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems,” *2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)*, Singapore, 2026.
+1. C. Hong, B. Shi, R. Zhu, Y. Wang, C. Jiang, and **<u>L. Xie</u>**†, “Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems,” *2026 IEEE 37th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)*, Singapore, 2026.
 
-1. **L. Xie**, G. Shen, G. Li, and L. Chen, “Ergodic Secrecy Rate of Movable Antenna-Aided MIMOME Systems with Statistical ECSI,” *2026 IEEE 14th Sensor Array and Multichannel Signal Processing Workshop (SAM)*, Shenzhen, China, 2026.
+1. **<u>L. Xie</u>**, G. Shen, G. Li, and L. Chen, “Ergodic Secrecy Rate of Movable Antenna-Aided MIMOME Systems with Statistical ECSI,” *2026 IEEE 14th Sensor Array and Multichannel Signal Processing Workshop (SAM)*, Shenzhen, China, 2026.
 
-1. **L. Xie**, H. He, S. Song, S. Jin, and K. B. Letaief, “Unlocking Bistatic Target Detection for ISAC: Synergizing Deterministic Pilots and Unknown Random Data Payloads,” *IEEE International Conference on Communications (ICC)*, Glasgow, UK, 2026.<br>{{ vm_icc }}
+1. **<u>L. Xie</u>**, H. He, S. Song, S. Jin, and K. B. Letaief, “Unlocking Bistatic Target Detection for ISAC: Synergizing Deterministic Pilots and Unknown Random Data Payloads,” *IEEE International Conference on Communications (ICC)*, Glasgow, UK, 2026.<br>{{ vm_icc }}
 
-1. P. Wang, Y. Lin, **L. Xie**, W. Mei, and J. Fang, “Sensing Mutual Information for Target-Mounted IRS-Enabled Wireless Sensing,” *2025 IEEE 102nd Vehicular Technology Conference (VTC2025-Fall)*, Chengdu, China, 2025.
+1. P. Wang, Y. Lin, **<u>L. Xie</u>**, W. Mei, and J. Fang, “Sensing Mutual Information for Target-Mounted IRS-Enabled Wireless Sensing,” *2025 IEEE 102nd Vehicular Technology Conference (VTC2025-Fall)*, Chengdu, China, 2025.
 
-1. **L. Xie**, F. Liu, Z. Xie, Z. Jiang, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE International Conference on Communications (ICC)*, Denver, USA, 2024.<br>{{ vm_icc }}
+1. **<u>L. Xie</u>**, F. Liu, Z. Xie, Z. Jiang, and S. Song, “Sensing Mutual Information with Random Signals in Gaussian Channels,” *IEEE International Conference on Communications (ICC)*, Denver, USA, 2024.<br>{{ vm_icc }}
 
-1. **L. Xie**, S. Song, and Y. C. Eldar, “Model-driven Sensing Node Selection for Maneuvering Target Tracking,” *IEEE Wireless Communications and Networking Conference (WCNC)*, Dubai, UAE, 2024.<br>{{ vm_wcnc }}
+1. **<u>L. Xie</u>**, S. Song, and Y. C. Eldar, “Model-driven Sensing Node Selection for Maneuvering Target Tracking,” *IEEE Wireless Communications and Networking Conference (WCNC)*, Dubai, UAE, 2024.<br>{{ vm_wcnc }}
 
-1. Y. Xu, D. Xu, **L. Xie**, and S. Song, “Joint BS Selection, User Association, and Beamforming Design for Network Integrated Sensing and Communication,” *IEEE Global Communications Conference (GLOBECOM)*, 2023.<br>{{ vm_globecom }}
+1. Y. Xu, D. Xu, **<u>L. Xie</u>**, and S. Song, “Joint BS Selection, User Association, and Beamforming Design for Network Integrated Sensing and Communication,” *IEEE Global Communications Conference (GLOBECOM)*, 2023.<br>{{ vm_globecom }}
 
-1. Y. Xu, **L. Xie**, D. Xu, and S. Song, “Fundamental Limits and Base Station Selection for Collaborative Sensing in Perceptive Mobile Network,” *IEEE International Mediterranean Conference on Communications and Networking (MeditCom)*, 2023.
+1. Y. Xu, **<u>L. Xie</u>**, D. Xu, and S. Song, “Fundamental Limits and Base Station Selection for Collaborative Sensing in Perceptive Mobile Network,” *IEEE International Mediterranean Conference on Communications and Networking (MeditCom)*, 2023.
 
-1. **L. Xie**, X. Yu, and S. Song, “Intelligent Reflecting Surface-Aided Maneuvering Target Sensing: True Velocity Estimation,” *IEEE International Symposium on Wireless Communication Systems (ISWCS)*, 2022.
+1. **<u>L. Xie</u>**, X. Yu, and S. Song, “Intelligent Reflecting Surface-Aided Maneuvering Target Sensing: True Velocity Estimation,” *IEEE International Symposium on Wireless Communication Systems (ISWCS)*, 2022.
 
-1. **L. Xie** and S. Song, “Iterative sparse recovery based passive localization in perceptive mobile networks,” *Proceedings of the 1st ACM MobiCom Workshop on Integrated Sensing and Communications Systems*, 2022.
+1. **<u>L. Xie</u>** and S. Song, “Iterative sparse recovery based passive localization in perceptive mobile networks,” *Proceedings of the 1st ACM MobiCom Workshop on Integrated Sensing and Communications Systems*, 2022.
 
-1. **L. Xie**, P. Li, X. Su, J. Tong, Z. He, and W. Zhang, “Reduced-dimension space-time adaptive processing in the presence of multiple targets,” *IEEE International Geoscience and Remote Sensing Symposium (IGARSS)*, Brussels, Belgium, 2021.
+1. **<u>L. Xie</u>**, P. Li, X. Su, J. Tong, Z. He, and W. Zhang, “Reduced-dimension space-time adaptive processing in the presence of multiple targets,” *IEEE International Geoscience and Remote Sensing Symposium (IGARSS)*, Brussels, Belgium, 2021.
 
-1. **L. Xie**, Z. He, and J. Tong, “A Fast Gridless Method for High Order Motion Parameter Estimation Based on PUMA,” *2020 15th IEEE International Conference on Signal Processing (ICSP)*, Beijing, China, 2020.
+1. **<u>L. Xie</u>**, Z. He, and J. Tong, “A Fast Gridless Method for High Order Motion Parameter Estimation Based on PUMA,” *2020 15th IEEE International Conference on Signal Processing (ICSP)*, Beijing, China, 2020.
 
 </details>
 
