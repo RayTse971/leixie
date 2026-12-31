@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Lei's Homepage"
-description              : "AI & Signal Processing"
+title                    : "Lei Xie | Southeast University"
+description              : "Integrated Sensing and Communication, Signal Processing & AI"
 repository               : "https://raytse971.github.io/leixie"
 google_scholar_stats_use_cdn : true
 
