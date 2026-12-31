@@ -268,13 +268,13 @@ Students are grouped by year of entry and listed alphabetically by family name.
 # 📖 Experience
 {: id="-educations"}
 
-- *Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
+- *2024.5-Present* &nbsp; **Associate Professor**, School of Cyber Science and Engineering, Southeast University, Nanjing, China.
 
-- *2021–2024* &nbsp; **Postdoctoral Fellow**, Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China.
+- *2021.9–2024.4* &nbsp; **Postdoctoral Fellow**, Department of Electronic and Computer Engineering, The Hong Kong University of Science and Technology, Hong Kong, China.
 
-- *2016–2021* &nbsp; **Ph.D. in Signal and Information Processing**, University of Electronic Science and Technology of China, Chengdu, China.
+- *2016.9–2021.6* &nbsp; **Ph.D. in Signal and Information Processing**, University of Electronic Science and Technology of China, Chengdu, China.
 
-- *2012–2016* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
+- *2012.9–2016.6* &nbsp; **B.E. in Electronic Information Engineering**, University of Electronic Science and Technology of China, Chengdu, China.
 
 
 # 🔬 Funding
