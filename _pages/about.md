@@ -109,7 +109,7 @@ CCF 2026 (7th edition), CAS 2025 (broad subject category), 2025 JIF (released Ju
 
 Chenghao Li, Liangjiang Chen, Yasong Wang, Xiwei Zhang, Kunming Luo, Fanman Meng, and **Lei Xie**†
 
-*International Conference on Learning Representations* (**ICLR**), 2027.
+*International Conference on Learning Representations* (**ICLR**), 2027.<br>{{ vm_iclr }}
 
 Users describe a new evaluation criterion in natural language. OASIS identifies relevant visual evidence and scores images without retraining the model.
 
@@ -121,7 +121,7 @@ Users describe a new evaluation criterion in natural language. OASIS identifies 
 
 **Lei Xie**, Fan Liu, Shenghui Song, and Shi Jin
 
-*IEEE Transactions on Wireless Communications* (**IEEE TWC**), vol. 25, pp. 26385–26401, 2026.
+*IEEE Transactions on Wireless Communications* (**IEEE TWC**), vol. 25, pp. 26385–26401, 2026.<br>{{ vm_twc }}
 
 We show how a bistatic receiver can detect targets by combining known pilots with the statistical information in unknown data symbols, without decoding the payload.
 
@@ -133,7 +133,7 @@ We show how a bistatic receiver can detect targets by combining known pilots wit
 
 **Lei Xie**, Hengtao He, Yifeng Xiong, Fan Liu, and Shi Jin
 
-*IEEE Transactions on Signal Processing* (**IEEE TSP**), vol. 74, pp. 4273–4289, 2026.
+*IEEE Transactions on Signal Processing* (**IEEE TSP**), vol. 74, pp. 4273–4289, 2026.<br>{{ vm_tsp }}
 
 We analyze how random data affect sensing in clutter and design pilots that maximize the signal-to-clutter-plus-noise ratio for a given payload or on average across payloads.
 
