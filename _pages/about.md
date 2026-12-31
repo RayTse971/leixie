@@ -15,7 +15,7 @@ Welcome! 👋
 
 Hi, I’m **Lei Xie (谢磊)**, an associate professor in the School of Cyber Science and Engineering at **Southeast University**, Nanjing, China.
 
-My research focuses on **integrated sensing and communication (ISAC)**. I use signal processing and machine learning to study how wireless networks can detect and track targets while transmitting data. My interests also include wireless communications, radar signal processing, physical-layer security, and computer vision.
+My research focuses on **integrated sensing and communication (ISAC)**. I use signal processing and machine learning to study how wireless networks can detect and track targets while transmitting data. My interests also include wireless communications, signal processing, physical-layer security, and computer vision.
 
 I received my B.E. in Electronic Information Engineering in 2016 and my Ph.D. in Signal and Information Processing in 2021, both from the University of Electronic Science and Technology of China (UESTC). From 2021 to 2024, I was a postdoctoral fellow in the Department of Electronic and Computer Engineering at the Hong Kong University of Science and Technology (HKUST).
 
@@ -221,7 +221,7 @@ Our research group at Southeast University focuses on two main areas.
 
 - **Integrated Sensing and Communication (ISAC).** We investigate the fundamental limits and algorithm design of ISAC systems, with particular interests in sensing with random communication signals, cooperative sensing, target detection and tracking, and physical-layer security.
 
-- **Artificial Intelligence (AI).** We explore machine learning and multimodal intelligence, with applications in wireless communications, radar sensing, computer vision, and image quality assessment.
+- **Artificial Intelligence (AI).** We explore machine learning and multimodal intelligence, with applications in wireless communications, radar sensing, and computer vision.
 
 ## Master’s Students
 
