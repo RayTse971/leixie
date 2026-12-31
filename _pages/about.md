@@ -165,7 +165,7 @@ Students are grouped by year of entry and listed alphabetically by family name.
 <div style="display: flex; flex-wrap: wrap; gap: 0 2rem;" markdown="1">
 <div style="flex: 1 1 16rem;" markdown="1">
 
-### 2026 Cohort
+### 2026
 
 - Xinyu Jing (景心愉)
 - Bangjia Wang (汪帮家)
@@ -176,7 +176,7 @@ Students are grouped by year of entry and listed alphabetically by family name.
 </div>
 <div style="flex: 1 1 16rem;" markdown="1">
 
-### 2025 Cohort
+### 2025
 
 - Qiyuan He (何其原)
 - Wei Tan (谭炜)
@@ -186,10 +186,6 @@ Students are grouped by year of entry and listed alphabetically by family name.
 
 </div>
 </div>
-
-## Join Us
-
-We welcome students with a strong foundation in mathematics and signal processing, an interest in communications or computer vision, and experience with Python or C++. Students can lead research projects, present their work at conferences, and collaborate with academic and industry partners.
 
 
 
