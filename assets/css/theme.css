@@ -1,0 +1,124 @@
+/* The template measures #site-nav to decide which links fit. */
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+.masthead__menu .greedy-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Avoid pale text on a white background during the template's default transitions. */
+.theme-changing * { transition: none !important; }
+.greedy-nav .visible-links a { margin: 0 .65rem; }
+.greedy-nav .masthead__menu-item--lg { padding-right: .6rem; }
+
+#site-nav button,
+#theme-toggle {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  place-items: center;
+  cursor: pointer;
+  color: #365a87;
+  background: #f1f5fa;
+  border: 1px solid #dbe4ed;
+  border-radius: 50%;
+}
+#theme-toggle { display: none; flex-shrink: 0; }
+html[data-theme] #theme-toggle { display: grid; }
+#site-nav { min-height: 40px; }
+#site-nav .navicon, #site-nav .navicon::before, #site-nav .navicon::after {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+#site-nav button:not(.close) .navicon::before { top: -6px; }
+#site-nav button:not(.close) .navicon::after { bottom: -6px; }
+#site-nav .close .navicon { background: transparent; }
+#site-nav button:hover,
+#theme-toggle:hover { background: #dfeaf8; }
+#theme-toggle:focus-visible,
+#site-nav button:focus-visible {
+  outline: 2px solid #337ac2;
+  outline-offset: 2px;
+}
+html[data-theme="light"] .theme-sun,
+html[data-theme="dark"] .theme-moon { display: none; }
+
+/* The next heading has a negative offset for sticky navigation. Keep both
+   publication summaries clickable over the whole row, including its lower half. */
+.page__content details { position: relative; z-index: 1; }
+.page__content details > summary { scroll-margin-top: 4.5rem; }
+
+/* Keep printed pages light. The original theme supplies all light-mode colors. */
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --page-bg: #101722;
+    --nav-bg: #161f2c;
+    --text: #d1dbe7;
+    --heading: #f2f6fc;
+    --link: #91c6ff;
+    --rule: #304055;
+    --surface: #1d2a3c;
+    --hover: #2a405b;
+    background: var(--page-bg);
+  }
+
+  [data-theme="dark"] body {
+    color: var(--text);
+    background: var(--page-bg);
+  }
+  [data-theme="dark"] :is(h1, h2, h3, h4, h5, h6, strong) {
+    color: var(--heading);
+  }
+  [data-theme="dark"] :is(a, summary) strong { color: inherit; }
+  [data-theme="dark"] :is(.page__content a, .sidebar a) { color: var(--link); }
+  [data-theme="dark"] :is(.page__content a, .sidebar a):hover { color: #c8e3ff; }
+  [data-theme="dark"] .page__content a { text-decoration-color: #537ca9; }
+  [data-theme="dark"] .page__content a:hover { text-decoration-color: currentColor; }
+  /* The journal and conference summaries have a fixed inline blue in about.md. */
+  [data-theme="dark"] .page__content details > summary { color: var(--link) !important; }
+  [data-theme="dark"] :is(.page__content h1, .author__avatar img, hr, .paper-box) {
+    border-color: var(--rule);
+  }
+  [data-theme="dark"] .sidebar .social-icons i { color: #b0c6df; }
+  [data-theme="dark"] .page__content li::marker { color: #98afca; }
+
+  [data-theme="dark"] :is(.masthead, .greedy-nav) {
+    background: var(--nav-bg);
+    border-color: var(--rule);
+  }
+  [data-theme="dark"] .greedy-nav a { color: var(--text); }
+  [data-theme="dark"] .greedy-nav a:hover { color: var(--heading); }
+  [data-theme="dark"] .greedy-nav .visible-links a::before { background: var(--link); }
+  [data-theme="dark"] #site-nav button {
+    background: var(--surface);
+    color: var(--text);
+    border-color: #40546e;
+  }
+  [data-theme="dark"] #site-nav button:hover { background: var(--hover); }
+  [data-theme="dark"] .greedy-nav .hidden-links {
+    background: var(--surface);
+    border-color: var(--rule);
+  }
+  [data-theme="dark"] .greedy-nav .hidden-links li { border-color: var(--rule); }
+  [data-theme="dark"] .greedy-nav .hidden-links::before { border-bottom-color: var(--rule); }
+  [data-theme="dark"] .greedy-nav .hidden-links::after { border-bottom-color: var(--surface); }
+  [data-theme="dark"] .greedy-nav .hidden-links a:hover { background: var(--hover); }
+
+  [data-theme="dark"] #theme-toggle {
+    color: #ffd487;
+    background: var(--surface);
+    border-color: #40546e;
+  }
+  [data-theme="dark"] #theme-toggle:hover { background: var(--hover); }
+  [data-theme="dark"] :is(#theme-toggle, #site-nav button, a, summary):focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+  }
+  [data-theme="dark"] ::selection { color: white; background: #335e92; }
+}

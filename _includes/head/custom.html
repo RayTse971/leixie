@@ -7,6 +7,57 @@
 <meta name="msapplication-TileImage" content="images/mstile-144x144.png?v=M44lzPylqQ">
 <meta name="msapplication-config" content="images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
+<script>
+  /* Apply the saved preference before the page body is painted. */
+  (function () {
+    const key = 'leixie:theme';
+    const root = document.documentElement;
+    const system = window.matchMedia('(prefers-color-scheme: dark)');
+    const bar = document.querySelector('meta[name="theme-color"]');
+    let preference = null;
+    let toggle;
+
+    try { preference = localStorage.getItem(key); } catch (error) { /* Storage is optional. */ }
+
+    function render() {
+      const dark = preference === 'dark' || (preference !== 'light' && system.matches);
+      const next = dark ? 'dark' : 'light';
+      if (toggle && next !== root.dataset.theme) {
+        root.classList.add('theme-changing');
+        requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('theme-changing')));
+      }
+      root.dataset.theme = next;
+      bar.content = dark ? '#161f2c' : '#ffffff';
+      if (toggle) {
+        const label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+        toggle.title = label;
+        toggle.setAttribute('aria-label', label);
+      }
+    }
+
+    render();
+    document.addEventListener('DOMContentLoaded', function () {
+      toggle = document.getElementById('theme-toggle');
+      if (!toggle) return;
+      render();
+      toggle.addEventListener('click', function () {
+        preference = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        render();
+        try { localStorage.setItem(key, preference); } catch (error) { /* Keep this tab usable. */ }
+      });
+    });
+
+    if (system.addEventListener) system.addEventListener('change', render);
+    else if (system.addListener) system.addListener(render);
+    window.addEventListener('storage', function (event) {
+      if (event.key === key || event.key === null) {
+        preference = event.newValue;
+        render();
+      }
+    });
+  })();
+</script>
+<link rel="stylesheet" href="assets/css/theme.css">
 <link rel="stylesheet" href="assets/css/academicons.css"/>
 
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
